@@ -1,0 +1,8 @@
+﻿  Main.cpp
+C:\Users\Marko\OneDrive\Desktop\grafika\Klima\Source\Main.cpp(140,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Marko\OneDrive\Desktop\grafika\Klima\Source\Main.cpp(141,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Marko\OneDrive\Desktop\grafika\Klima\Source\Main.cpp(243,24): warning C4566: character represented by universal-character-name '\u010D' cannot be represented in the current code page (1252)
+C:\Users\Marko\OneDrive\Desktop\grafika\Klima\Source\Main.cpp(243,51): warning C4566: character represented by universal-character-name '\u010D' cannot be represented in the current code page (1252)
+C:\Users\Marko\OneDrive\Desktop\grafika\Klima\Source\Main.cpp(244,24): warning C4566: character represented by universal-character-name '\u010D' cannot be represented in the current code page (1252)
+C:\Users\Marko\OneDrive\Desktop\grafika\Klima\Source\Main.cpp(244,56): warning C4566: character represented by universal-character-name '\u010D' cannot be represented in the current code page (1252)
+  Klima.vcxproj -> C:\Users\Marko\OneDrive\Desktop\grafika\Klima\x64\Debug\Klima.exe
